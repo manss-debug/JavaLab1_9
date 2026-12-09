@@ -44,3 +44,59 @@ git checkout -b dev1
 powershell -ExecutionPolicy Bypass -File .\scripts\download-libraries.ps1
 ```
 Скрипт скачает Bootstrap 5.3.3 (`bootstrap.min.css`, `bootstrap.bundle.min.js`) и jQuery 3.6.4 в папки `css` и `js` веб-приложения.
+
+## Лабораторная работа 1.12 — Создание представлений веб-приложения
+
+### Цель работы
+Получить практические навыки создания представлений для проекта Java EE с использованием JSP и JSTL.
+
+### Выполненные задачи
+- Создана JSP-страница `role.jsp` для отображения должностей.
+- Создана JSP-страница `person.jsp` для отображения сотрудников.
+- Подключена библиотека JSTL.
+- Использован Expression Language для вывода данных.
+- Использован тег `c:forEach` для формирования таблиц.
+- Созданы формы добавления должностей и сотрудников.
+- Настроены переходы между страницами через сервлеты.
+- Обновлена главная страница `index.jsp`.
+
+### Структура представлений
+
+```text
+src/main/webapp/
+├── views/
+│   ├── role.jsp
+│   └── person.jsp
+└── index.jsp
+```
+
+### Маршруты
+
+| Страница | Адрес |
+|---|---|
+| Главная | `/persons/` |
+| Сотрудники | `/persons/person` |
+| Должности | `/persons/role` |
+
+### Используемые технологии
+- Java 17
+- JSP
+- JSTL 3.0
+- Jakarta Servlet API
+- Apache Maven
+- Apache Tomcat 10.1
+- HTML и CSS
+
+### Тестовые данные
+Для проверки отображения созданы четыре должности и четыре сотрудника. Данные выводятся в таблицы с помощью JSTL.
+
+### Сборка проекта
+
+```bash
+mvn clean package
+```
+
+Результат сборки: `target/persons.war`.
+
+### Автор
+GitHub: [manss-debug](https://github.com/manss-debug)
