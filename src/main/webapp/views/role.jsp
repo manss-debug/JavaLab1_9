@@ -82,11 +82,15 @@
             cursor: pointer;
         }
 
-        a { color: white; margin-right: 20px; }
+        a {
+            color: white;
+            margin-right: 20px;
+        }
     </style>
 </head>
 
 <body>
+
 <header>
     Управление персоналом
     <nav>
@@ -96,6 +100,7 @@
 </header>
 
 <div class="container">
+
     <div class="panel table-panel">
         <h2>Список должностей</h2>
 
@@ -127,12 +132,17 @@
 
         <form method="post" action="">
             <label for="inputRole">Должность</label>
-            <input type="text" id="inputRole"
-                   name="inputRole" placeholder="Введите должность">
+
+            <input type="text"
+                   id="inputRole"
+                   name="inputRole"
+                   placeholder="Введите должность">
 
             <button type="submit">Добавить</button>
         </form>
     </div>
+
 </div>
+
 </body>
 </html>

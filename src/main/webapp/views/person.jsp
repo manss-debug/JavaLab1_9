@@ -100,13 +100,18 @@
             cursor: pointer;
         }
 
-        a { color: white; margin-right: 20px; }
+        a {
+            color: white;
+            margin-right: 20px;
+        }
     </style>
 </head>
 
 <body>
+
 <header>
     Управление персоналом
+
     <nav>
         <a href="${pageContext.request.contextPath}/person">Сотрудники</a>
         <a href="${pageContext.request.contextPath}/role">Должности</a>
@@ -114,6 +119,7 @@
 </header>
 
 <div class="container">
+
     <div class="panel table-panel">
         <h2>Список сотрудников</h2>
 
@@ -159,8 +165,10 @@
             <input type="text" id="firstname" name="firstname">
 
             <label for="role">Должность</label>
+
             <select id="role" name="role">
                 <option value="">Выберите должность</option>
+
                 <c:forEach var="role" items="${roles}">
                     <option value="${role.id}">
                         <c:out value="${role.namerole}"/>
@@ -177,6 +185,8 @@
             <button type="submit">Добавить</button>
         </form>
     </div>
+
 </div>
+
 </body>
 </html>
